@@ -1,0 +1,11 @@
+# Python 3.11 (64-bit) recommended; 3.10 is the minimum for the MobileNetV2 script.
+# PyTorch is NOT listed here: install the GPU build first (see setup_windows.bat).
+numpy>=1.24 
+scipy>=1.10
+scikit-learn>=1.3
+pillow>=10.0
+matplotlib>=3.7
+SimpleITK>=2.2
+torch>=2.0.0
+torchvision>=0.15.0
+
