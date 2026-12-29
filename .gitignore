@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Windows folder configuration files
+desktop.ini
+Desktop.ini
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# ML / PyTorch checkpoints, logs, plots, and large data
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+outputs_*/
+results_*/
+data/
+dataset/
+datasets/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
